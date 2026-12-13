@@ -1,0 +1,96 @@
+{
+  "HKEY_CURRENT_USER": {
+    "name": "HKEY_CURRENT_USER",
+    "values": {},
+    "subkeys": {
+      "Control Panel": {
+        "name": "Control Panel",
+        "values": {},
+        "subkeys": {
+          "Desktop": {
+            "name": "Desktop",
+            "values": {
+              "BackgroundColor": {
+                "type": "REG_SZ",
+                "data": "#008080"
+              }
+            },
+            "subkeys": {}
+          },
+          "International": {
+            "name": "International",
+            "values": {
+              "Locale": {
+                "type": "REG_SZ",
+                "data": "zh-TW"
+              }
+            },
+            "subkeys": {}
+          }
+        }
+      },
+      "Software": {
+        "name": "Software",
+        "values": {},
+        "subkeys": {
+          "PapuaWebOS": {
+            "name": "PapuaWebOS",
+            "values": {},
+            "subkeys": {
+              "Shell": {
+                "name": "Shell",
+                "values": {
+                  "TaskbarPosition": {
+                    "type": "REG_SZ",
+                    "data": "bottom"
+                  },
+                  "QuickLaunchItems": {
+                    "type": "REG_SZ",
+                    "data": "showDesktop,explorer,msdos"
+                  }
+                },
+                "subkeys": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "HKEY_LOCAL_MACHINE": {
+    "name": "HKEY_LOCAL_MACHINE",
+    "values": {},
+    "subkeys": {
+      "SOFTWARE": {
+        "name": "SOFTWARE",
+        "values": {},
+        "subkeys": {
+          "PapuaWebOS": {
+            "name": "PapuaWebOS",
+            "values": {},
+            "subkeys": {
+              "CurrentVersion": {
+                "name": "CurrentVersion",
+                "values": {
+                  "ProductName": {
+                    "type": "REG_SZ",
+                    "data": "Papua WebOS"
+                  },
+                  "Version": {
+                    "type": "REG_SZ",
+                    "data": "98.0.3547"
+                  },
+                  "RegisteredOwner": {
+                    "type": "REG_SZ",
+                    "data": "Papua WebOS User"
+                  }
+                },
+                "subkeys": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
